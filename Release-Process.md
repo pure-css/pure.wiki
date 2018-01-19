@@ -1,6 +1,6 @@
 # Pure Deployment Checklist
 
-These are the steps formally used to publish a new version of Purw. They are very verbose and can be simplified as you get comfortable with stream lining the process.
+These are the steps formally used to publish a new version of Pure. They are very verbose and can be simplified as you get comfortable with stream lining the process.
 
 For all of these steps, replace `1.0.0` with the correct version!
 
